@@ -1,0 +1,15 @@
+The separation of preprocessing tasks into individual scripts is a good software engineering practice. However, the order of feature selection, splitting, scaling and window construction needs careful verification to identify potential data leakage.
+Does RUL capping reduce real uncertainty, or does it simply simplify the prediction problem? ***** 
+
+Splitting by engine ID, fitting the scaler only on training data, and using past observations for rolling features are appropriate decisions.
+
+However, I would like you to provide stronger justification for three choices: the RUL cap of 125, the correlation threshold of 0.10, and the exclusion of the cycle feature.
+
+These decisions may influence not only prediction accuracy but also the estimated uncertainty. I would therefore encourage you to validate them experimentally rather than simply assume that they are optimal.
+
+**Think about this UC:**
+Could removing sensors increase epistemic uncertainty?	
+Does RUL capping affect uncertainty estimation?	
+Will you use the same preprocessing for all three models?	
+Will you evaluate uncertainty on unseen engines?	
+Are you evaluating against capped or original test RUL values?
