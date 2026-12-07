@@ -1,0 +1,42 @@
+[
+    {
+        "seed": 0,
+        "model_path": "fd001_lstm_member_0.keras",
+        "epochs_run": 18,
+        "best_epoch": 3,
+        "best_val_nll": -2.08955717086792,
+        "best_val_mae_cycles": 8.400692604482174
+    },
+    {
+        "seed": 1,
+        "model_path": "fd001_lstm_member_1.keras",
+        "epochs_run": 17,
+        "best_epoch": 2,
+        "best_val_nll": -2.0726935863494873,
+        "best_val_mae_cycles": 8.711258880794048
+    },
+    {
+        "seed": 2,
+        "model_path": "fd001_lstm_member_2.keras",
+        "epochs_run": 16,
+        "best_epoch": 1,
+        "best_val_nll": -1.8741743564605713,
+        "best_val_mae_cycles": 9.850812144577503
+    },
+    {
+        "seed": 3,
+        "model_path": "fd001_lstm_member_3.keras",
+        "epochs_run": 17,
+        "best_epoch": 2,
+        "best_val_nll": -2.038736581802368,
+        "best_val_mae_cycles": 8.689993992447853
+    },
+    {
+        "seed": 4,
+        "model_path": "fd001_lstm_member_4.keras",
+        "epochs_run": 18,
+        "best_epoch": 3,
+        "best_val_nll": -1.9738035202026367,
+        "best_val_mae_cycles": 9.165811352431774
+    }
+]
