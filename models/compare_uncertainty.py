@@ -3,7 +3,7 @@
 Reads the results the methods already saved (nothing is retrained or re-predicted)
 and puts them side by side: one table and two figures.
 
-Run from the project root (after cnn_mc_dropout, lstm_mc_dropout and lstm_ensemble_evaluation):
+Run from the project root (after cnn_mc_dropout, cnn_mc_noise, lstm_mc_dropout and lstm_ensemble_evaluation):
     python -m models.compare_uncertainty
 """
 import json
@@ -34,6 +34,7 @@ def run(processed_dir=PROCESSED_DIR, fig_dir=FIG_DIR):
     mc = load_json(processed_dir / "fd001_cnn_mc_metrics.json")
     ens = load_json(processed_dir / "fd001_lstm_ens_metrics.json")
     lmc = load_json(processed_dir / "fd001_lstm_mc_metrics.json")
+    noisy = load_json(processed_dir / "fd001_cnn_mc_noise_metrics.json")
     single = ens["by_number_of_members"][0]          # the LSTM with only 1 network
 
     # ---------------------------------------------------------------- table
@@ -53,6 +54,14 @@ def run(processed_dir=PROCESSED_DIR, fig_dir=FIG_DIR):
          "interval_width": mc["mpiw"],
          "nll": mc["nll_capped"],
          "spearman_std_error": mc["spearman_std_vs_abs_error"]},
+        {"model": "CNN + MC Dropout + data noise",
+         "rmse": noisy["rmse"],
+         "mae": noisy["mae"],
+         "r2": noisy["r2"],
+         "coverage_95": noisy["picp"],
+         "interval_width": noisy["mpiw"],
+         "nll": noisy["nll"],
+         "spearman_std_error": noisy["spearman_std_vs_abs_error"]},
         {"model": "LSTM, 1 network",
          "rmse": single["rmse"],
          "mae": single["mae"],
