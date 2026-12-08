@@ -1,0 +1,27 @@
+{
+    "dropout_rate": 0.2,
+    "n_samples": 100,
+    "validation_search": [
+        {
+            "rate": 0.1,
+            "val_nll": -1.6610455513000488
+        },
+        {
+            "rate": 0.2,
+            "val_nll": -1.746098279953003
+        },
+        {
+            "rate": 0.3,
+            "val_nll": -1.6089222431182861
+        }
+    ],
+    "rmse": 15.19675794458697,
+    "mae": 11.764823913574219,
+    "r2": 0.856188952922821,
+    "picp": 0.96,
+    "mpiw": 64.02847876537106,
+    "nll": 4.090545177459717,
+    "spearman_std_vs_abs_error": 0.3279207920792079,
+    "share_of_variance_epistemic": 0.20141860842704773,
+    "picp_epistemic_only": 0.67
+}
